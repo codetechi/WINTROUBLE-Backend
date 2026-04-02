@@ -1,4 +1,3 @@
-# WINTROUBLE-
 # WinTrouble - System Troubleshooting Application
 
 ## 🚀 Overview
@@ -19,3 +18,4 @@ WinTrouble is a full-stack application designed to monitor, analyze, and diagnos
 
 ## 🎯 Purpose
 The goal of this project is to simplify system troubleshooting by providing a centralized platform for monitoring and resolving issues efficiently.
+My Copyrights to the idea of project.
