@@ -1,0 +1,14 @@
+[
+  {
+    "issueId": "windows_update_service",
+    "description": "Check if Windows Update service is running",
+    "command": "(Get-Service -Name 'wuauserv').Status",
+    "expectedValue": "Running"
+  },
+  {
+    "issueId": "disk_space_c",
+    "description": "Check available disk space on C: drive (in GB)",
+    "command": "[math]::Round((Get-WmiObject -Class Win32_LogicalDisk -Filter \"DeviceID='C:'\" | Select-Object -ExpandProperty FreeSpace) / 1GB, 2)",
+    "expectedValue": "1"
+  }
+]

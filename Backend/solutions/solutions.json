@@ -1,0 +1,20 @@
+[
+  {
+    "issueId": "windows_update_service",
+    "issueTitle": "Windows Update Service Not Running",
+    "explanation": "The Windows Update service is not running, which may prevent automatic updates and security patches.",
+    "commands": [
+      "Start-Service -Name 'wuauserv'",
+      "Set-Service -Name 'wuauserv' -StartupType Automatic"
+    ]
+  },
+  {
+    "issueId": "disk_space_c",
+    "issueTitle": "Low Disk Space on C: Drive",
+    "explanation": "The C: drive has less than 10 GB of free space, which can cause system slowdowns or failures.",
+    "commands": [
+      "Start-Process cleanmgr.exe -ArgumentList '/sagerun:1' -Wait",
+      "Remove-Item -Path 'C:\\Temp\\*' -Recurse -Force"
+    ]
+  }
+]
